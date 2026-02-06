@@ -1,0 +1,22 @@
+/* WhatsApp Notification Admin CSS */
+
+/* Menu icon for sidebar - multiple selector patterns */
+.icon-AdminWhatsAppNotification:before,
+[class*="AdminWhatsAppNotification"] [class^="icon-"]:before,
+#nav-sidebar li.maintab a.AdminWhatsAppNotification:before {
+    content: "\f232" !important;
+    /* fa-whatsapp */
+    font-family: 'FontAwesome' !important;
+}
+
+/* Sidebar menu item icon */
+#nav-sidebar .maintab.link-levelone a[href*="WhatsAppNotification"]:before,
+#nav-sidebar .link-levelone.maintab-AdminWhatsAppNotification>a:before {
+    content: "\f232" !important;
+    font-family: 'FontAwesome' !important;
+    font-size: 1.4em;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    margin-right: 10px;
+}

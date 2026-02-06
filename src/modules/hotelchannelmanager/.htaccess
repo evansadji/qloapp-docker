@@ -1,0 +1,22 @@
+# Protect sensitive files
+<Files "config.xml">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "*.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Allow cron.php and webhook controller
+<Files "cron.php">
+    Order allow,deny
+    Allow from all
+</Files>
+
+# Allow index.php files
+<FilesMatch "^index\.php$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>

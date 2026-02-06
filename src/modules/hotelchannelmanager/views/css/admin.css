@@ -1,0 +1,36 @@
+/* Hotel Channel Manager Admin CSS */
+
+/* Menu icon for sidebar - link icon */
+.icon-AdminHotelChannelManager:before,
+[class*="AdminHotelChannelManager"] [class^="icon-"]:before,
+#nav-sidebar li.maintab a.AdminHotelChannelManager:before {
+    content: "\f0c1" !important;
+    font-family: 'FontAwesome' !important;
+}
+
+#nav-sidebar .maintab.link-levelone a[href*="HotelChannelManager"]:before,
+#nav-sidebar .link-levelone.maintab-AdminHotelChannelManager>a:before {
+    content: "\f0c1" !important;
+    font-family: 'FontAwesome' !important;
+    font-size: 1.4em;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+/** 
+ * SEMBUNYIKAN BANNER ASLI
+ * Kita menyasar elemen yang mengandung link eksternal QloApps
+ */
+.banner.panel a[href*="qloapps.com/channel-manager"] {
+    display: none !important;
+}
+
+/* Jika banner diganti secara dinamis, jangan biarkan versi aslinya muncul */
+#recommendation-wrapper:not(.hcm-replaced) .banner.panel {
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}

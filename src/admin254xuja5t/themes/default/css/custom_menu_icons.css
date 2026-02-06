@@ -1,0 +1,40 @@
+/* Custom Menu Icons for QloApps Modules */
+
+/* WhatsApp Notification Icon - using whatsapp icon from FontAwesome */
+.icon-AdminWhatsAppNotification:before {
+    content: "\f232";
+    /* fa-whatsapp */
+    font-family: 'FontAwesome';
+    font-size: 1.5em;
+}
+
+/* Xendit Payment Icon - using credit-card icon */
+.icon-AdminXenditPayment:before {
+    content: "\f09d";
+    /* fa-credit-card */
+    font-family: 'FontAwesome';
+    font-size: 1.5em;
+}
+
+/* Make icons display properly in sidebar */
+#nav-sidebar .maintab-AdminWhatsAppNotification>a:before,
+.maintab-AdminWhatsAppNotification>a:before {
+    content: "\f232" !important;
+    font-family: 'FontAwesome' !important;
+    font-size: 1.3em;
+    margin-right: 8px;
+}
+
+#nav-sidebar .maintab-AdminXenditPayment>a:before,
+.maintab-AdminXenditPayment>a:before {
+    content: "\f09d" !important;
+    font-family: 'FontAwesome' !important;
+    font-size: 1.3em;
+    margin-right: 8px;
+}
+
+/* Logo color customization - Change black logo to white */
+#header_shopversion {
+    filter: brightness(0) invert(1);
+    -webkit-filter: brightness(0) invert(1);
+}

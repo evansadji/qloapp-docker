@@ -1,0 +1,22 @@
+/* Xendit Payment Admin CSS */
+
+/* Menu icon for sidebar - multiple selector patterns */
+.icon-AdminXenditPayment:before,
+[class*="AdminXenditPayment"] [class^="icon-"]:before,
+#nav-sidebar li.maintab a.AdminXenditPayment:before {
+    content: "\f09d" !important;
+    /* fa-credit-card */
+    font-family: 'FontAwesome' !important;
+}
+
+/* Sidebar menu item icon */
+#nav-sidebar .maintab.link-levelone a[href*="XenditPayment"]:before,
+#nav-sidebar .link-levelone.maintab-AdminXenditPayment>a:before {
+    content: "\f09d" !important;
+    font-family: 'FontAwesome' !important;
+    font-size: 1.4em;
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    margin-right: 10px;
+}
