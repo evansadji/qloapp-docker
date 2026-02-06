@@ -1,0 +1,22 @@
+# Backup folders
+src_backup_*/
+
+# Environment files (keep .env.example, but ignore actual .env)
+# Uncomment line below if you want to exclude .env
+# .env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Docker volumes (if any local data)
+mysql_data/
